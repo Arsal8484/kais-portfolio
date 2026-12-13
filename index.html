@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KINDI Advance Intelligent System Lab (KAIS LAB) Portfolio</title>
+  <style>
+    :root { 
+      --bg: #0f172a; 
+      --card: #1e293b; 
+      --text: #f8fafc; 
+      --accent: #38bdf8; 
+      --muted: #94a3b8; 
+    }
+    * { 
+      box-sizing: border-box; 
+      margin: 0; 
+      padding: 0; 
+      font-family: system-ui, -apple-system, sans-serif; 
+    }
+    body { 
+      background: var(--bg); 
+      color: var(--text); 
+      line-height: 1.6; 
+      padding: 2rem 1rem; 
+    }
+    .container { 
+      max-width: 1100px; 
+      margin: 0 auto; 
+    }
+    header { 
+      text-align: center; 
+      padding: 3rem 1rem; 
+      border-bottom: 1px solid #334155; 
+      margin-bottom: 3rem; 
+    }
+    h1 { 
+      font-size: 2.5rem; 
+      color: var(--accent); 
+      margin-bottom: 0.5rem; 
+    }
+    p.subtitle { 
+      color: var(--muted); 
+      font-size: 1.1rem; 
+      max-width: 800px; 
+      margin: 0 auto; 
+    }
+    .vision-section {
+      background: rgba(56, 189, 248, 0.05);
+      border-left: 4px solid var(--accent);
+      padding: 2rem;
+      margin-bottom: 3rem;
+      border-radius: 0 0.75rem 0.75rem 0;
+    }
+    .vision-section h2 {
+      margin-top: 0;
+      margin-bottom: 1rem;
+      font-size: 1.5rem;
+      color: #fff;
+    }
+    .vision-section p {
+      color: var(--muted);
+      font-size: 0.98rem;
+      text-align: justify;
+    }
+    h2.section-title { 
+      font-size: 1.75rem; 
+      margin-bottom: 1.5rem; 
+      border-left: 4px solid var(--accent); 
+      padding-left: 0.75rem; 
+    }
+    .grid { 
+      display: grid; 
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); 
+      gap: 1.5rem; 
+      margin-bottom: 3rem; 
+    }
+    .card { 
+      background: var(--card); 
+      border-radius: 0.75rem; 
+      overflow: hidden; 
+      border: 1px solid #334155; 
+    }
+    .video-wrapper { 
+      position: relative; 
+      padding-bottom: 56.25%; 
+      height: 0; 
+      background: #000; 
+    }
+    .video-wrapper video { 
+      position: absolute; 
+      top: 0; 
+      left: 0; 
+      width: 100%; 
+      height: 100%; 
+      border: 0; 
+    }
+    .card-body { 
+      padding: 1.25rem; 
+    }
+    .card-title { 
+      font-size: 1.2rem; 
+      margin-bottom: 0.5rem; 
+      color: #fff; 
+    }
+    .card-text { 
+      color: var(--muted); 
+      font-size: 0.95rem; 
+      margin-bottom: 1rem; 
+    }
+    .tag { 
+      display: inline-block; 
+      background: rgba(56, 189, 248, 0.15); 
+      color: var(--accent); 
+      padding: 0.2rem 0.6rem; 
+      border-radius: 99px; 
+      font-size: 0.8rem; 
+      margin-right: 0.4rem; 
+      margin-bottom: 0.4rem;
+    }
+    .contact { 
+      background: var(--card); 
+      padding: 2rem; 
+      border-radius: 0.75rem; 
+      text-align: center; 
+      border: 1px solid #334155; 
+    }
+    .contact a { 
+      color: var(--accent); 
+      text-decoration: none; 
+      margin: 0 0.75rem; 
+      font-weight: 600; 
+    }
+    .contact a:hover { 
+      text-decoration: underline; 
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>KINDI Advance Intelligent System Lab</h1>
+      <p class="subtitle">KAIS LAB | Qatar University</p>
+    </header>
+
+    <!-- Vision Section -->
+    <section class="vision-section">
+      <h2>Vision</h2>
+      <p>
+        Our vision is to be at the forefront of the technological revolution, leading the way in harnessing the power of emerging technologies to create a smarter, more connected world. We envision a future where AI, computer vision, NLP, machine learning, blockchain, and robotics seamlessly integrate into everyday life, driving innovation across industries and transforming how we work, live, and interact. By integrating interdisciplinary research, fostering innovation, and addressing ethical and societal implications, we strive to harness the power of AI to create a smarter, more connected world. Our commitment lies in driving positive change, shaping the future of technology, and empowering individuals and organizations to thrive in the digital age. Through pioneering research and strategic industry collaborations, we aim to transform Qatar into a hub for AI-driven solutions that advance societal well-being, economic development, and sustainable practices worldwide.
+      </p>
+    </section>
+
+    <!-- Featured Projects Grid (6 Projects) -->
+    <section>
+      <h2 class="section-title">Featured Research & Projects</h2>
+      <div class="grid">
+
+        <!-- Project 1 -->
+        <div class="card">
+          <div class="video-wrapper">
+            <video controls preload="metadata">
+              <!-- Replace USERNAME and REPO_NAME in step 3 -->
+              <source src="https://github.com/USERNAME/REPO_NAME/releases/download/v1.0/project1.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Project 1: Surgical Vision & VR-Enabled Telesurgery</h3>
+            <p class="card-text">Advanced VR setups and real-time medical computer vision models to support autonomous robotic telesurgery in critical healthcare sectors.</p>
+            <span class="tag">Medical AI</span><span class="tag">Surgical Robotics</span><span class="tag">PyTorch</span>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="card">
+          <div class="video-wrapper">
+            <video controls preload="metadata">
+              <source src="https://github.com/USERNAME/REPO_NAME/releases/download/v1.0/project2.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Project 2: Contactless rPPG & Vital Screening</h3>
+            <p class="card-text">Contactless, camera-based physiological monitoring targeting rPPG and rBCG to capture vital signs and screening metrics directly from facial videos.</p>
+            <span class="tag">rPPG</span><span class="tag">Contactless Sensing</span><span class="tag">Computer Vision</span>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="card">
+          <div class="video-wrapper">
+            <video controls preload="metadata">
+              <source src="https://github.com/USERNAME/REPO_NAME/releases/download/v1.0/project3.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Project 3: Generative Diffusion Models for Surgery</h3>
+            <p class="card-text">Generating high-fidelity synthetic surgical videos and dataset expansions using custom latent diffusion architectures to train robust clinical models.</p>
+            <span class="tag">Generative AI</span><span class="tag">Diffusion</span><span class="tag">Synthetic Data</span>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="card">
+          <div class="video-wrapper">
+            <video controls preload="metadata">
+              <source src="https://github.com/USERNAME/REPO_NAME/releases/download/v1.0/project4.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Project 4: Smart Qatar Driver Behavior Analytics</h3>
+            <p class="card-text">Analyzing eye-tracking and biometric signals in high-fidelity driving simulators to construct robust driver car-following models for Qatari highways.</p>
+            <span class="tag">Smart Cities</span><span class="tag">Biometrics</span><span class="tag">Behavior Modeling</span>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="card">
+          <div class="video-wrapper">
+            <video controls preload="metadata">
+              <source src="https://github.com/USERNAME/REPO_NAME/releases/download/v1.0/project5.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Project 5: 3D Medical Imaging & VLMs for Alzheimer's</h3>
+            <p class="card-text">Constructing multi-modal clinical frameworks using Vision-Language Models (VLMs) and 3D medical volume parsing for diagnostic assessment.</p>
+            <span class="tag">3D Vision</span><span class="tag">VLM</span><span class="tag">Neuroimaging</span>
+          </div>
+        </div>
+
+        <!-- Project 6 -->
+        <div class="card">
+          <div class="video-wrapper">
+            <video controls preload="metadata">
+              <source src="https://github.com/USERNAME/REPO_NAME/releases/download/v1.0/project6.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Project 6: Drone-Based Biometric Livestock Monitoring</h3>
+            <p class="card-text">Developing customized lightweight deep learning models deployed on UAV platforms for the automated detection, counting, and tracking of camel herds.</p>
+            <span class="tag">UAV Biometrics</span><span class="tag">Edge AI</span><span class="tag">Object Tracking</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact">
+      <h2>About & Contact Details</h2>
+      <p style="color: var(--muted); max-width: 700px; margin: 0 auto 1.5rem auto;">
+        KINDI Advance Intelligent System Lab (KAIS LAB) specializes in state-of-the-art computer vision models, clinical artificial intelligence validation, and smart city architectures. For collaborative opportunities, research grants, or academic training, please connect with us.
+      </p>
+      <div>
+        <a href="mailto:your.email@qu.edu.qa">✉️ Contact Email</a>
+        <a href="https://scholar.google.com" target="_blank">🎓 Google Scholar</a>
+        <a href="https://github.com" target="_blank">💻 GitHub</a>
+        <a href="https://linkedin.com" target="_blank">🔗 LinkedIn</a>
+      </div>
+    </section>
+  </div>
+
+</body>
+</html>
